@@ -1,0 +1,4 @@
+// resources.rc
+#include "resources.h"
+IDI_STOP  ICON "icos/stop.ico"
+IDI_START ICON "icos/start.ico"
